@@ -1,0 +1,21 @@
+<idea-plugin>
+    <id>com.example.mybatis-navigation-plugin</id>
+    <name>MyBatis Navigation</name>
+    <vendor email="support@example.com" url="http://www.example.com">Example Vendor</vendor>
+
+    <description><![CDATA[
+    Provides navigation between Java Mapper interfaces and MyBatis XML files.
+    ]]></description>
+
+    <!-- please see http://www.jetbrains.org/intellij/sdk/docs/basics/getting_started/plugin_compatibility.html
+         on how to target different products -->
+    <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.modules.java</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <!-- Register the LineMarkerProvider -->
+        <codeInsight.lineMarkerProvider
+                language="JAVA"
+                implementationClass="com.example.mybatis.MyBatisJavaToXmlMarkerProvider"/>
+    </extensions>
+</idea-plugin>
