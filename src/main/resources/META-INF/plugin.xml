@@ -1,5 +1,5 @@
 <idea-plugin>
-    <id>com.avemujica.mybatis-navigation-plugin</id>
+    <id>com.rainmoe.mybatis-navigation-plugin</id>
     <name>MyBatis Navigation</name>
     <vendor url="https://github.com/moeharumi">RainMoe</vendor>
 
@@ -16,6 +16,6 @@
         <!-- Register the LineMarkerProvider -->
         <codeInsight.lineMarkerProvider
                 language="JAVA"
-                implementationClass="com.avemujica.mybatis.MyBatisJavaToXmlMarkerProvider"/>
+                implementationClass="com.rainmoe.mybatis.MyBatisJavaToXmlMarkerProvider"/>
     </extensions>
 </idea-plugin>

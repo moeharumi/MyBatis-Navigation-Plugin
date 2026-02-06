@@ -1,4 +1,4 @@
-package com.example.mybatis
+package com.rainmoe.mybatis
 
 import com.intellij.codeInsight.daemon.RelatedItemLineMarkerInfo
 import com.intellij.codeInsight.daemon.RelatedItemLineMarkerProvider

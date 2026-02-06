@@ -1,46 +1,24 @@
 # MyBatis Navigation Plugin
 
-A simple and efficient IntelliJ IDEA plugin that provides navigation between Java MyBatis Mapper interfaces and their corresponding XML Mapper files.
+一个简单高效的 IntelliJ IDEA 插件，实现 Java MyBatis Mapper 接口与 XML 配置文件之间的快速跳转。
 
-## Features
+##  功能特性
 
-- **Java to XML Navigation**: Quickly navigate from a method in a Java Mapper interface to its corresponding SQL definition in the MyBatis XML file.
-  - Detects MyBatis Mapper interfaces automatically.
-  - Adds a navigation icon (arrow) in the gutter next to the method.
-  - Supports standard MyBatis XML tags: `<select>`, `<insert>`, `<update>`, `<delete>`.
+- **Java 跳转到 XML**：自动检测 Mapper 接口，在方法旁显示导航图标，点击即可跳转到对应的 XML SQL 定义。
+- **智能匹配**：支持 `<select>`, `<insert>`, `<update>`, `<delete>` 标签的精准定位。
 
-## Installation
+## 安装与使用
 
-### From Source
-1. Clone this repository.
-2. Open the project in IntelliJ IDEA.
-3. Run the `./gradlew buildPlugin` task.
-4. The plugin file will be generated in `build/libs/mybatis-navigation-plugin-1.0-SNAPSHOT.jar`.
-5. In IntelliJ IDEA, go to **Settings/Preferences** > **Plugins** > **Gear Icon** > **Install Plugin from Disk...** and select the generated JAR file.
+1. **源码安装**：
+   ```bash
+   ./gradlew buildPlugin
+   ```
+   在 IDEA 中选择 `Install Plugin from Disk...`，安装 `build/libs` 下生成的 jar 包。
 
-## Usage
+2. **使用方法**：
+   打开包含 MyBatis Mapper 的项目，点击接口方法左侧的箭头图标即可跳转。
 
-1. Open a Java project that uses MyBatis.
-2. Open a Mapper interface file.
-3. If a corresponding XML file exists (matching namespace and method name), you will see a navigation arrow in the left gutter.
-4. Click the arrow to jump directly to the SQL definition in the XML file.
 
-## Development
+##  开源协议
 
-### Prerequisites
-- JDK 17
-- IntelliJ IDEA Community or Ultimate
-
-### Build
-```bash
-./gradlew build
-```
-
-### Run
-```bash
-./gradlew runIde
-```
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+基于 [MIT License](LICENSE) 开源。
