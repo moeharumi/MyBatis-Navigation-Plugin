@@ -1,7 +1,7 @@
 <idea-plugin>
-    <id>com.example.mybatis-navigation-plugin</id>
+    <id>com.avemujica.mybatis-navigation-plugin</id>
     <name>MyBatis Navigation</name>
-    <vendor email="support@example.com" url="http://www.example.com">Example Vendor</vendor>
+    <vendor url="https://github.com/moeharumi">RainMoe</vendor>
 
     <description><![CDATA[
     Provides navigation between Java Mapper interfaces and MyBatis XML files.
@@ -16,6 +16,6 @@
         <!-- Register the LineMarkerProvider -->
         <codeInsight.lineMarkerProvider
                 language="JAVA"
-                implementationClass="com.example.mybatis.MyBatisJavaToXmlMarkerProvider"/>
+                implementationClass="com.avemujica.mybatis.MyBatisJavaToXmlMarkerProvider"/>
     </extensions>
 </idea-plugin>
